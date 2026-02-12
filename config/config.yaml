@@ -1,0 +1,6 @@
+env: "local" # Может быть прод/дев, смотря че делаем и куда грузим
+storage_path: "./storage/storage.db"
+http_server:
+  address: "localhost:8082"
+  timeout: 4s # Тут кароче время на прием/отправку запроса
+  idle_timeout: 60s # А тут время активного соединения клиента с сервером
